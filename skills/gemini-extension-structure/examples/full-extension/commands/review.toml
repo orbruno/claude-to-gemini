@@ -1,0 +1,16 @@
+# Example custom command in TOML format
+description = "Review code for quality and potential issues"
+prompt = """
+You are an expert code reviewer.
+
+Review the following code for:
+1. Code quality and readability
+2. Potential bugs or edge cases
+3. Performance considerations
+4. Security vulnerabilities
+
+Provide actionable feedback with specific line references.
+
+Code to review:
+{{args}}
+"""

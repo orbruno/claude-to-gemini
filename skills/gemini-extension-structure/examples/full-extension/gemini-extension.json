@@ -1,0 +1,24 @@
+{
+  "name": "full-extension",
+  "version": "1.0.0",
+  "mcpServers": {
+    "my-server": {
+      "command": "node",
+      "args": ["${extensionPath}/server.js"],
+      "env": {
+        "API_KEY": "${API_KEY}"
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md",
+  "excludeTools": [
+    "run_shell_command(rm -rf)"
+  ],
+  "settings": [
+    {
+      "name": "API_KEY",
+      "description": "API key for the service",
+      "sensitive": true
+    }
+  ]
+}

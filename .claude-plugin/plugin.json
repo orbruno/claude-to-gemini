@@ -1,0 +1,10 @@
+{
+  "name": "claude-to-gemini",
+  "version": "0.1.0",
+  "description": "Converts Claude Code plugins into Gemini CLI extensions with full automation",
+  "author": {
+    "name": "Orlando Bruno",
+    "email": "orlandobruno@example.com"
+  },
+  "keywords": ["conversion", "gemini", "plugin", "extension", "cross-platform"]
+}

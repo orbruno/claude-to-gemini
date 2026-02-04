@@ -1,0 +1,16 @@
+# Converted from Claude command: commands/review.md
+description = "Review code for quality issues"
+prompt = """
+Review the specified code file for quality issues.
+
+Check for:
+1. Code style consistency
+2. Potential bugs or edge cases
+3. Security vulnerabilities
+4. Performance concerns
+
+Provide specific, actionable feedback with line references.
+
+Code to review:
+@{{{args}}}
+"""

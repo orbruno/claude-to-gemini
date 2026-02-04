@@ -1,0 +1,9 @@
+{
+  "name": "code-review-assistant",
+  "version": "1.0.0",
+  "description": "AI-powered code review assistant",
+  "author": {
+    "name": "Developer",
+    "email": "dev@example.com"
+  }
+}
